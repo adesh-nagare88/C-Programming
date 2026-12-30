@@ -1,0 +1,20 @@
+#include<stdio.h>
+void detGrade(int marks){
+    if(marks>=75){
+        printf("Distinction");
+    }else if(marks<75 && marks>=65){
+        printf("First class");
+    }else if(marks<65 && marks>=55){
+        printf("Second class");
+    }else if(marks<55 && marks>=40){
+        printf("Pass");
+    }else{
+        printf("Fail");
+    }
+}
+void main(){
+    int marks;
+    printf("Enter your marks:");
+    scanf("%d",&marks);
+    detGrade(marks);
+}
